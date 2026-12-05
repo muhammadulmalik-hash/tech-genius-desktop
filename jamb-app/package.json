@@ -1,0 +1,7 @@
+{
+  "description": "Tech Genius JAMB Practice — desktop app (Windows) that opens the live JAMB practice site.",
+  "main": "main.js",
+  "name": "tech-genius-jamb-practice-desktop",
+  "private": true,
+  "version": "1.1.0"
+}
